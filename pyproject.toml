@@ -3,10 +3,21 @@ name = "astrology-poster"
 version = "0.1.0"
 description = "Generate astrology-themed posters from sky position data."
 requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.8",
+    "pandas>=2.2",
+    "skyfield>=1.50",
+]
+
+[project.scripts]
+astrology-poster = "astrology_poster.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
 
 [tool.setuptools.packages.find]
 where = ["src"]
-

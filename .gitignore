@@ -6,4 +6,8 @@ __pycache__/
 dist/
 build/
 *.pyc
-
+*.bsp
+hip_main.dat
+constellationship.fab
+sample.svg
+*.egg-info/
