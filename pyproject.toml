@@ -1,0 +1,12 @@
+[project]
+name = "astrology-poster"
+version = "0.1.0"
+description = "Generate astrology-themed posters from sky position data."
+requires-python = ">=3.11"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

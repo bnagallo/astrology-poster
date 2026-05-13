@@ -1,0 +1,2 @@
+"""Astrology poster generator package."""
+
